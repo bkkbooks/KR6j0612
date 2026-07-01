@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6j0612/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0612/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說善樂長者經
+  identifiers:
+    krp: KR6j0612
+    cbeta: T21n1380
+    cbeta_old_id: T21n1380
+    authorityid: CA0002907
+    json_key: T1380
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1380.xml
+    old_id: T21n1380
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0612_000-T.yaml, hash: 'sha256:51914736be409b5e45b391e3c99141cc1c67eaf0e954f39bbdd8bdf12ab3247b'}
+  - {seq: 1, filename: KR6j0612_001-T.yaml, hash: 'sha256:96e2de019ee2a743a41bfc290524478daf44c3bc08db0cce70ecd78a8f885922'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0612_000-T.markers.yaml, hash: 'sha256:e62f0adf935fcd83666be9d0bab89ee9ac8eeeafc7b24cdad8946623e19cc7f0'}
+  - {seq: 1, role: markers, filename: assets/KR6j0612_001-T.markers.yaml, hash: 'sha256:a96b67a0029360a5039c4012456560381bae124faff6dbac05925677f74df9d7'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0612_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1180
+  label: 佛說善樂長者經
+  type: juan
+  level: 1
+hash: sha256:889b511fd3cc727730b1ea530c2fa9a30005704b270e54cc4e1bf22f09c4d088

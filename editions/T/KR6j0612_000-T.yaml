@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0612/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說善樂長者經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1380.xml
+    old_id: T21n1380
+hash: sha256:51914736be409b5e45b391e3c99141cc1c67eaf0e954f39bbdd8bdf12ab3247b
