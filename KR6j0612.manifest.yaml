@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0612_000.yaml, hash: 'sha256:51914736be409b5e45b391e3c99141cc1c67eaf0e954f39bbdd8bdf12ab3247b'}
-  - {seq: 1, filename: KR6j0612_001.yaml, hash: 'sha256:7baa49971cafc039cd69bd3ba35dab42f95e20ef3a0762ea787022a120387874'}
+  - {seq: 1, filename: KR6j0612_001.yaml, hash: 'sha256:96e2de019ee2a743a41bfc290524478daf44c3bc08db0cce70ecd78a8f885922'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0612_001.markers.yaml, hash: 'sha256:f315227a6cb797703eb9c79babace8e2ae054279bf844904e7c549f77eb1cf52'}
+  - {seq: 0, role: markers, filename: assets/KR6j0612_000.markers.yaml, hash: 'sha256:8f7fb317b6068503b6daea1328c7806fe98a7a1fdcef5a248fc90fdfa593fa1e'}
+  - {seq: 1, role: markers, filename: assets/KR6j0612_001.markers.yaml, hash: 'sha256:7881b387aafa8939961a82c0bed26cb8d2ce3b3faa0f616246dd3b3627572e7f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,7 +46,4 @@ table_of_contents:
   label: 佛說善樂長者經
   type: juan
   level: 1
-hash: sha256:e812f93f8b4253404c1f957c7824f44dad4bd0ce01043c66fa745a4f49113c85
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:b0f8c3933f98c9fbe7e89ea1bd468ca238e121a060421f0351f65a4a987867cf
